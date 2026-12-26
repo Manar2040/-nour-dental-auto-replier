@@ -42,7 +42,7 @@ Python 3.14, FastAPI, Pydantic AI, Google Gemini (`gemini-3.5-flash-lite`), Lang
 - Stop the trigger and the tunnel when the demo is finished: run `stopTrigger` in Apps Script
 
 ## Demo
-
+[Watch the 2-minute demo video](https://youtu.be/CS_PYJTBhdM)
 ## Demo Screenshots
 ![Gmail draft - Omar, 300 EGP](screenshots/01-gmail-draft.png)
 
