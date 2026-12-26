@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+cloudflared.exe
+demo.mp4
+facts-original.md
